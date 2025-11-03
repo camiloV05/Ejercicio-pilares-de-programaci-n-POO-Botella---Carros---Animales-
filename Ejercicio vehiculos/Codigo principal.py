@@ -1,0 +1,43 @@
+from Automovil import Automovil
+from Furgoneta import Furgoneta
+from Camion import Camion
+
+#Codigo principal
+print("----- AUTOMÓVIL -----")
+auto = Automovil("Sedan", "Rojo")
+auto.descripcion()
+auto.arranque()
+auto.aceleracion_frenado()
+auto.sistema_direccion()
+auto.climatizacion()
+auto.tipo_seguridad()
+auto.luces()
+auto.sistema_ventanas()
+auto.sistema_espejo()
+auto.apagado()
+
+print("----- FURGONETA -----")
+van = Furgoneta("Van", "Blanca")
+van.descripcion()
+van.arranque()
+van.aceleracion_frenado()
+van.sistema_direccion()
+van.climatizacion()
+van.tipo_seguridad()
+van.luces()
+van.sistema_ventanas()
+van.sistema_espejo()
+van.apagado()
+
+print("----- CAMIÓN -----")
+truck = Camion("Big Truck", "Azul")
+truck.descripcion()
+truck.arranque()
+truck.aceleracion_frenado()
+truck.sistema_direccion()
+truck.climatizacion()
+truck.tipo_seguridad()
+truck.luces()
+truck.sistema_ventanas()
+truck.sistema_espejo()
+truck.apagado()
